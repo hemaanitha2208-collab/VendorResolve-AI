@@ -2,3 +2,4 @@ streamlit
 pandas
 hindsight-client
 groq
+python-dotenv
